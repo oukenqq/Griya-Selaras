@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd app/frontend && yarn build",
+  "outputDirectory": "app/frontend/build",
+  "env": {
+    "REACT_APP_BACKEND_URL": "@react_app_backend_url"
+  }
+}
